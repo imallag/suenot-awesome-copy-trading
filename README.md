@@ -46,6 +46,7 @@ Positions on these venues are public, so you can follow any wallet, not only tra
 - [pvp.trade](https://pvp.trade/) - Telegram trading for groups, where you copy or countertrade your friends.
 - [DexTrading](https://dextrading.com/copy-trade/hyperliquid) - Copies Hyperliquid and Aster traders one by one, or as a group that opens a position only when several of them agree.
 - [HyperWhale](https://hyperwhale.xyz) - Hyperliquid whale tracker with one-click copying and counter-trading.
+- [Mira](https://mirafinance.xyz) - AI-first on-chain intelligence platform that turns consistent Hyperliquid traders into strategies you follow as a portfolio from your own account.
 
 ## Tokens and Wallets
 
